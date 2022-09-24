@@ -1,2 +1,2 @@
-MxYtdownloader(BETA)です。
-高速、簡単にYoutubeの動画をダウンロードすることができます。
+This is Youtubedownloader.
+This allows you to download video quickly and safety.
